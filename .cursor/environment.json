@@ -1,0 +1,4 @@
+{
+  "name": "COEPOWER SVG test-report docs",
+  "install": "bash .cursor/install.sh"
+}
